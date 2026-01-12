@@ -1,0 +1,135 @@
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.calendar-header button {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.calendar-week-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.calendar-cell {
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  padding: 6px;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.calendar-cell.empty {
+  border: none;
+  background: transparent;
+  cursor: default;
+}
+
+.calendar-cell.today {
+  border: 2px solid #2563eb;
+}
+
+.calendar-day {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.calendar-calories {
+  font-size: 10px;
+}
+
+.gym-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+
+.gym-dot.gym {
+  background: #22c55e;
+}
+
+.gym-dot.rest {
+  background: #6366f1;
+}
+
+/* Legend */
+.calendar-legend {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+  font-size: 12px;
+  align-items: center;
+}
+
+.calendar-legend .box {
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.box.low { background: #dcfce7; }
+.box.ok { background: #4ade80; }
+.box.over { background: #facc15; }
+
+.calendar-legend .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.dot.gym { background: #22c55e; }
+.dot.rest { background: #6366f1; }
+.calendar-cell {
+  position: relative;
+}
+
+.gym-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+
+.gym-dot.gym {
+  background: #22c55e;
+}
+
+.gym-dot.rest {
+  background: #6366f1;
+}
+
+.calendar-legend span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.calendar-cell {
+  position: relative; /* 🔴 REQUIRED */
+}
